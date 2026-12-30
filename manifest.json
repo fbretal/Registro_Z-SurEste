@@ -1,0 +1,21 @@
+{
+  "name": "Registro - Veolia Sureste",
+  "short_name": "Registro ORN",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#005596",
+  "icons": [
+    {
+      "src": "RegistroLogo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "RegistroLogo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
